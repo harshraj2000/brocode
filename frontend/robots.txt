@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brocodedigital.example/sitemap.xml
